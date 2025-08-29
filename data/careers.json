@@ -1,0 +1,81 @@
+{
+  "nodes": [
+    {
+      "id": "Frontend Engineer",
+      "cluster": "Web",
+      "importance": 3,
+      "skills": [
+        "JavaScript",
+        "React",
+        "HTML/CSS"
+      ],
+      "description": "Build user-facing web apps, UI, and interactions."
+    },
+    {
+      "id": "Backend Engineer",
+      "cluster": "Cloud",
+      "importance": 3,
+      "skills": [
+        "Node.js",
+        "Databases",
+        "APIs"
+      ],
+      "description": "Design scalable servers and services."
+    },
+    {
+      "id": "Data Scientist",
+      "cluster": "Data",
+      "importance": 2,
+      "skills": [
+        "Python",
+        "Statistics",
+        "ML"
+      ],
+      "description": "Extract insights and build ML models."
+    },
+    {
+      "id": "ML Engineer",
+      "cluster": "AI",
+      "importance": 2,
+      "skills": [
+        "TensorFlow",
+        "PyTorch",
+        "MLOps"
+      ],
+      "description": "Productionize machine learning systems."
+    },
+    {
+      "id": "Product Designer",
+      "cluster": "Design",
+      "importance": 1,
+      "skills": [
+        "UX",
+        "Figma",
+        "Prototyping"
+      ],
+      "description": "Design delightful product experiences."
+    }
+  ],
+  "links": [
+    {
+      "source": "Frontend Engineer",
+      "target": "Backend Engineer"
+    },
+    {
+      "source": "Frontend Engineer",
+      "target": "Product Designer"
+    },
+    {
+      "source": "Data Scientist",
+      "target": "ML Engineer"
+    },
+    {
+      "source": "Backend Engineer",
+      "target": "ML Engineer"
+    },
+    {
+      "source": "Data Scientist",
+      "target": "Backend Engineer"
+    }
+  ]
+}
